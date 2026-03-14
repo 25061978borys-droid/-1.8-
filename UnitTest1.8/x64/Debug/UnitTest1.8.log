@@ -1,0 +1,6 @@
+﻿  UnitTest1.8.cpp
+     Creating library D:\ООП (навчання)\№1.8\№1.8\x64\Debug\UnitTest1.8.lib and object D:\ООП (навчання)\№1.8\№1.8\x64\Debug\UnitTest1.8.exp
+UnitTest1.8.obj : error LNK2019: unresolved external symbol "public: bool __cdecl Cursor::LongLong::Init(long,unsigned long)" (?Init@LongLong@Cursor@@QEAA_NJK@Z) referenced in function "public: void __cdecl UnitTest16::UnitTest16::TestChangePosition(void)" (?TestChangePosition@UnitTest16@1@QEAAXXZ)
+UnitTest1.8.obj : error LNK2019: unresolved external symbol "public: bool __cdecl Cursor::Init(class Cursor::LongLong,class Cursor::LongLong,int,int)" (?Init@Cursor@@QEAA_NVLongLong@1@0HH@Z) referenced in function "public: void __cdecl UnitTest16::UnitTest16::TestChangePosition(void)" (?TestChangePosition@UnitTest16@1@QEAAXXZ)
+UnitTest1.8.obj : error LNK2019: unresolved external symbol "public: void __cdecl Cursor::changePos(class Cursor::LongLong,class Cursor::LongLong)" (?changePos@Cursor@@QEAAXVLongLong@1@0@Z) referenced in function "public: void __cdecl UnitTest16::UnitTest16::TestChangePosition(void)" (?TestChangePosition@UnitTest16@1@QEAAXXZ)
+D:\ООП (навчання)\№1.8\№1.8\x64\Debug\UnitTest1.8.dll : fatal error LNK1120: 3 unresolved externals
